@@ -15,6 +15,6 @@
   "dependencies": {
     "ffprobe": "^1.1.2",
     "ffprobe-static": "^3.1.0",
-    "glob": "^7.1.4"
+    "glob": "^13.0.6"
   }
 }
